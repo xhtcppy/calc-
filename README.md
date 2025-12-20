@@ -36,36 +36,13 @@
 
 #### 使用说明
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
 1. 运行程序后，会显示操作菜单（1-8）：
    - 1-7：选择不同的数学运算（加、减、乘、除、取余、取整除法、幂运算）
    - 8：查看历史记录
+   - 9：退出程序
 2. 根据提示输入对应选项，并输入两个数字进行运算。
 3. 每次运算结果会自动保存到 `history.txt` 文件中。
-4. 输入 `y` 或 `Y` 可继续计算，否则按任意键退出程序。
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-1. Fork 本仓库
-2. 新建 Feat_xxx 分支
-3. 提交代码
-4. 新建 Pull Request
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+4. 在菜单选项中，选择9即可退出程序
 1. 使用 Readme_XXX.md 来支持不同的语言，例如 Readme_en.md, Readme_zh.md
 2. Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
 3. 你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
