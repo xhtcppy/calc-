@@ -23,7 +23,7 @@
 - `main.py`：整合 `ini.py` 的功能，实现主程序逻辑，支持循环计算和退出机制。
 
 #### 安装教程
-1. 确保已安装 Python 3.6 环境。
+1. 确保已安装 Python 3.6+ 环境。
 2. 克隆仓库到本地：
    ```bash
    git clone https://gitee.com/xue-haotong-1/jisuanqi.git
