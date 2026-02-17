@@ -1,4 +1,4 @@
-﻿import datetime
+import datetime
 
 # 获取当前本地时间并格式化为「年-月-日 时:分:秒」
 current_time = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -151,13 +151,7 @@ def read_history():
         print("没有历史记录哦，快去做计算吧~")
 
 def clear_history():
-    import os
-
-    # 定义根目录下的history.txt路径（根据系统修改）
-    # Windows示例：file_path = "C:\\history.txt"
-    # Linux/macOS示例：file_path = "/history.txt"
-    file_path = "history.txt"  # 以Linux为例，Windows需替换
-
+    file_path = "history.txt"  
     try:
         # 删除文件
         os.remove(file_path)
